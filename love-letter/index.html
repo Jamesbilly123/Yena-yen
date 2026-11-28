@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--
+    Swap photos: put files in /images and match the src below EXACTLY,
+    including the real extension (Windows File Explorer often hides .webp).
+    Edit the letter text in the <div class="paper"> block.
+    Click the wax seal to open; click the letter to close.
+  -->
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="rose" viewBox="0 0 90 110">
+      <ellipse cx="38" cy="92" rx="10" ry="22" fill="#2f6a3c" transform="rotate(-28 38 92)"/>
+      <ellipse cx="54" cy="92" rx="10" ry="22" fill="#3d8250" transform="rotate(26 54 92)"/>
+      <ellipse cx="45" cy="78" rx="7" ry="16" fill="#4b955c"/>
+      <ellipse cx="45" cy="46" rx="26" ry="24" fill="#9b2744"/>
+      <ellipse cx="32" cy="42" rx="14" ry="18" fill="#c43b5c" transform="rotate(-30 32 42)"/>
+      <ellipse cx="58" cy="42" rx="14" ry="18" fill="#d85a74" transform="rotate(30 58 42)"/>
+      <ellipse cx="45" cy="32" rx="16" ry="14" fill="#e2788c"/>
+      <ellipse cx="38" cy="46" rx="10" ry="12" fill="#f0a3b2" transform="rotate(-20 38 46)"/>
+      <ellipse cx="52" cy="46" rx="10" ry="12" fill="#f7c4ce" transform="rotate(18 52 46)"/>
+      <circle cx="45" cy="46" r="7" fill="#f4d58d"/>
+    </symbol>
+    <symbol id="rose-blush" viewBox="0 0 90 110">
+      <ellipse cx="38" cy="92" rx="10" ry="22" fill="#3d8250" transform="rotate(-24 38 92)"/>
+      <ellipse cx="54" cy="94" rx="10" ry="20" fill="#2f6a3c" transform="rotate(30 54 94)"/>
+      <ellipse cx="46" cy="48" rx="24" ry="22" fill="#d48a96"/>
+      <ellipse cx="34" cy="44" rx="13" ry="16" fill="#e8b4bc" transform="rotate(-28 34 44)"/>
+      <ellipse cx="58" cy="44" rx="13" ry="16" fill="#f0c8ce" transform="rotate(28 58 44)"/>
+      <ellipse cx="46" cy="34" rx="14" ry="12" fill="#f7dde1"/>
+      <circle cx="46" cy="48" r="6" fill="#f6e2a8"/>
+    </symbol>
+    <symbol id="blossom" viewBox="0 0 70 80">
+      <ellipse cx="28" cy="66" rx="7" ry="16" fill="#3d8250" transform="rotate(-20 28 66)"/>
+      <ellipse cx="38" cy="66" rx="7" ry="16" fill="#4b955c" transform="rotate(22 38 66)"/>
+      <circle cx="22" cy="36" r="11" fill="#f4b8c5"/>
+      <circle cx="44" cy="36" r="11" fill="#e892a4"/>
+      <circle cx="33" cy="24" r="11" fill="#f7d0d8"/>
+      <circle cx="26" cy="46" r="10" fill="#e07890"/>
+      <circle cx="40" cy="46" r="10" fill="#f0a3b2"/>
+      <circle cx="33" cy="36" r="6" fill="#f6e2a8"/>
+    </symbol>
+    <symbol id="vine" viewBox="0 0 120 120">
+      <path d="M10 110 C 20 70, 50 90, 40 50 C 32 20, 70 30, 80 18" fill="none" stroke="#3d8250" stroke-width="3"/>
+      <ellipse cx="28" cy="72" rx="8" ry="14" fill="#4b955c" transform="rotate(-40 28 72)"/>
+      <ellipse cx="52" cy="48" rx="7" ry="12" fill="#3d8250" transform="rotate(30 52 48)"/>
+      <circle cx="78" cy="16" r="10" fill="#e892a4"/>
+      <circle cx="88" cy="22" r="8" fill="#f4b8c5"/>
+      <circle cx="84" cy="10" r="7" fill="#f7d0d8"/>
+      <circle cx="84" cy="16" r="4" fill="#f6e2a8"/>
+    </symbol>
+  </svg>
+
+  <main class="scene">
+    <input type="checkbox" id="open" />
+    <p class="hint">Tap the seal to open</p>
+
+    <div class="petals" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+
+    <div class="garden" aria-hidden="true">
+      <svg class="bloom bloom-l1" viewBox="0 0 90 110"><use href="#rose"/></svg>
+      <svg class="bloom bloom-l2" viewBox="0 0 90 110"><use href="#rose-blush"/></svg>
+      <svg class="bloom bloom-l3" viewBox="0 0 70 80"><use href="#blossom"/></svg>
+      <svg class="bloom bloom-r1" viewBox="0 0 90 110"><use href="#rose"/></svg>
+      <svg class="bloom bloom-r2" viewBox="0 0 90 110"><use href="#rose-blush"/></svg>
+      <svg class="bloom bloom-r3" viewBox="0 0 70 80"><use href="#blossom"/></svg>
+      <svg class="bloom bloom-t1" viewBox="0 0 70 80"><use href="#blossom"/></svg>
+      <svg class="bloom bloom-b1" viewBox="0 0 90 110"><use href="#rose-blush"/></svg>
+    </div>
+
+    <div class="stage">
+      <label class="letter" for="open">
+        <div class="paper">
+          <svg class="corner-art corner-tl" viewBox="0 0 120 120"><use href="#vine"/></svg>
+          <svg class="corner-art corner-tr" viewBox="0 0 120 120"><use href="#vine"/></svg>
+          <svg class="corner-art corner-bl" viewBox="0 0 120 120"><use href="#vine"/></svg>
+          <svg class="corner-art corner-br" viewBox="0 0 120 120"><use href="#vine"/></svg>
+          <h1>My Palanggaaaaaa,</h1>
+          <div class="flourish"></div>
+          <p class="date">I love you always and forever &lt;3</p>
+          <p>
+            Palanggaaaa, I just want to take a moment to appreciate you and everything that you do. ❤️
+          </p>
+          <p>
+            I know that life isn't always easy for you. I know there are days when you get tired, stressed, and overwhelmed, but despite all of that, you still choose to keep going. You continue to work hard, fulfill your responsibilities, and give your best in everything you do. Maybe sometimes you don't realize it, but I see all your efforts, even the little things that you think nobody notices.
+          </p>
+          <p>
+            I want you to know how proud I am of you. I'm proud of how strong, responsible, and hardworking you are. I admire your dedication and the way you keep pushing yourself even when things get difficult. I know you have your own struggles, silent battles, and moments when you feel exhausted, but I hope you never forget how amazing you are.
+          </p>
+          <p>
+            I may not always say it, but I appreciate you more than words can explain. Thank you for being the person that you are. Thank you for your sacrifices, your patience, and all the efforts you make every single day. You don't have to be strong all the time, Langga. It's okay to rest, it's okay to feel tired, and it's okay to take a break. You deserve peace, happiness, and all the beautiful things this world has to offer. 
+          </p>
+          <p>
+            I hope you never feel that your hard work is meaningless because I see it, I value it, and I admire you for it. I hope that one day, all your sacrifices will turn into the beautiful life you've always dreamed of. And when that day comes, I hope I will still be right beside you, celebrating every achievement and reminding you how far you've come.
+          </p>
+          <p>
+            Please don't be too hard on yourself. You are doing better than you think, and I'm always going to be proud of you, whether you're achieving something big or simply surviving a difficult day.
+          </p>
+          <p>
+            I love you, and I hope you never doubt how much you mean to me. Keep chasing your dreams, Palangga. I'll always be one of the people cheering for you. You deserve to be appreciated, not just today, but every single day. ❤️
+          </p>
+
+          <div class="photos">
+            <figure class="photo">
+              <img src="images/photo-1.jpg" alt="us" />
+              <span>us</span>
+            </figure>
+            <figure class="photo">
+              <img src="images/photo-2.jpg" alt="always" />
+              <span>always</span>
+            </figure>
+            <figure class="photo">
+              <img src="images/photo-3.jpg" alt="yours" />
+              <span>yours</span>
+            </figure>
+          </div>
+
+          <p class="sign">Forever yours</p>
+        </div>
+      </label>
+
+      <label class="envelope-wrap" for="open">
+        <div class="envelope">
+          <div class="pocket"></div>
+          <div class="pocket-front"></div>
+          <div class="flap"></div>
+          <div class="seal" aria-hidden="true"></div>
+        </div>
+      </label>
+    </div>
+  </main>
+</body>
+</html>
